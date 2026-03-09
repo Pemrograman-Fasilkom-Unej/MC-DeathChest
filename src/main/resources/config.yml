@@ -1,0 +1,19 @@
+# DeathChest Configuration
+
+# How long (seconds) only the dead player may open the chest for free
+free-access-seconds: 600       # 10 minutes
+
+# How long (seconds) the dead player must pay emeralds to open
+paid-access-seconds: 1800      # 30 minutes
+
+# Cost in emeralds per 10-minute block inside the paid window
+emerald-cost-per-period: 8
+
+# How many seconds until the chest is auto-removed
+expiry-seconds: 86400          # 24 hours
+
+# Particle update interval in ticks (20 = 1 second)
+particle-interval-ticks: 20
+
+# How many seconds between hologram text updates
+hologram-update-ticks: 100
