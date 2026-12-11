@@ -1,7 +1,7 @@
 name: DeathChest
-version: 1.0.0
+version: 1.0.1
 main: com.darkun7.deathchest.DeathChestPlugin
-api-version: 1.21
+api-version: '26.3'
 description: Stores player inventory in a chest on death with particle tracking.
 author: darkun7
 
